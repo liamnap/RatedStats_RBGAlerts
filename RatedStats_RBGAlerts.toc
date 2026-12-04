@@ -1,8 +1,8 @@
-## Interface: 120105
+## Interface: 120105, 120107
 ## Title: RatedStats - RBG Alerts
 ## Notes: Floating Rated Battleground premade group watcher
 ## Author: liamnap
-## Version: v1.0
+## Version: v1.1
 ## IconTexture: Interface\AddOns\RatedStats_RBGAlerts\RatedStats.tga
 ## Group: RatedStats
 ## SavedVariables: RBGAlertsDB
